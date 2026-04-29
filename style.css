@@ -1,0 +1,170 @@
+/* style.css */
+:root {
+  --primary-color: #243b55;
+  --secondary-color: #141e30;
+  --accent-color: #ffffff;
+  --text-light: #ffffff;
+  --bg-light: #f0f4f8;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--bg-light);
+  color: var(--primary-color);
+  line-height: 1.6;
+}
+
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 5%;
+  background-color: var(--secondary-color); /* Aapka dark blue color */
+}
+
+.navbar-brand img {
+  transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover img {
+  transform: scale(1.1); /* Hover karne par logo thoda bada hoga */
+}
+.nav-links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+}
+
+.cart-link i {
+    font-size: 1.2rem;
+    color: #fff; /* Aapki theme ke mutabiq */
+    transition: 0.3s;
+}
+
+.cart-link i:hover {
+    color: #00d2ff; /* Hover color */
+}
+
+#cart-count {
+    display: none; /* Shuru mein chhupa hua, JS se show hoga agar items honge */
+}
+/* Header & Navbar */
+header {
+  background: var(--secondary-color);
+  padding: 10px 0;
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.logo {
+  font-size: 24px;
+  color: var(--accent-color);
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  position: relative;
+}
+
+.nav-links li {
+  position: relative;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text-light);
+  padding: 10px 15px;
+  display: block;
+}
+
+/* Dropdown menus */
+.nav-links .dropdown-content,
+.nav-links .dropdown-sub {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: var(--secondary-color);
+  border: 1px solid var(--accent-color);
+  z-index: 999;
+  min-width: 150px;
+}
+
+.nav-links li:hover > .dropdown-content,
+.dropdown-content li:hover > .dropdown-sub {
+  display: block;
+}
+
+.dropdown-content li,
+.dropdown-sub li {
+  position: relative;
+  white-space: nowrap;
+}
+
+/* JS toggled class */
+.dropdown-content.show {
+  display: block;
+}
+
+/* Hero Section (Home) */
+.hero {
+  padding: 80px 20px;
+  text-align: center;
+  background: linear-gradient(to right, var(--secondary-color), var(--primary-color));
+  color: var(--text-light);
+}
+
+/* Footer */
+footer {
+  background: var(--secondary-color);
+  color: var(--text-light);
+  text-align: center;
+  padding: 20px 10px;
+}
+
+.social-icons a {
+  margin: 0 10px;
+  display: inline-block;
+}
+
+.social-icons img {
+        width: 30px;
+        margin: 0 10px;
+        border-radius: 50%;
+        transition: transform 0.3s ease;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    flex-direction: column;
+    width: 100%;
+    display: none;
+    background: var(--secondary-color);
+  }
+
+  .nav-links li {
+    width: 100%;
+  }
+
+  .navbar.active .nav-links {
+    display: flex;
+  }
+}

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="icon" href="face.png" type="image/x-icon">
+  <title>Products - Face Detector Analyzer</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script defer src="script.js"></script>
+  <style>
+    .card img {
+      object-fit: cover;
+      height: 200px;
+    }
+
+    @media (max-width: 576px) {
+      .card-body {
+        padding: 1rem 0.75rem;
+      }
+      .card-title {
+        font-size: 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+   <!-- Header with Navbar -->
+  <header>
+  <nav class="navbar">
+    <a class="navbar-brand d-flex align-items-center" href="index.html" style="text-decoration: none;">
+      <img src="facelogo.png" alt="AI-FaceAnalyzer Logo" style="height: 45px; width: auto; margin-right: 10px;">
+      <span class="logo-text" style="color: white; font-weight: bold; font-size: 1.2rem;">AI-FaceAnalyzer</span>
+    </a>
+
+    <ul class="nav-links d-flex align-items-center" style="list-style: none; margin: 0; padding: 0;">
+      
+      <li class="dropdown me-4">
+        <a href="#" style="color: white; text-decoration: none; font-weight: 500;">Menu ▾</a>
+        <ul class="dropdown-content">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#">Services ▸</a>
+            <ul class="dropdown-sub">
+              <li><a href="ai-face-analysis.html">AI- Face Analysis</a></li>
+              <li><a href="ai-tools.html">AI-Tools</a></li>
+              <li><a href="products.html">products</a></li>
+              <li><a href="subscription.html">Subscription</a></li>
+            </ul>
+          </li>
+          <li><a href="team.html">Our Team</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="signup.html">Signup</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </li>
+
+      <li class="cart-item" style="list-style: none;">
+        <a href="cart.html" style="color: white; text-decoration: none; position: relative; font-size: 1.3rem;">
+          <i class="fas fa-shopping-cart"></i>
+          <span id="cart-count" style="
+            position: absolute;
+            top: -12px;
+            right: -12px;
+            background: #ff4d4d;
+            color: white;
+            font-size: 0.7rem;
+            padding: 2px 6px;
+            border-radius: 50%;
+            font-weight: bold;
+            display: none; /* JS automatically shows this when items are added */
+          ">0</span>
+        </a>
+      </li>
+
+    </ul>
+  </nav>
+</header>
+
+  <main>
+    <section class="hero" id="tools">
+      <h1>Our Products</h1>
+    </section>
+    
+  </main>
+
+  <!-- Products Section -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-5">Select your required products and get beautiful & flawless skin</h2>
+
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-md-2 row-cols-lg-3 g-4">
+
+        <!-- Product 1 -->
+        <div class="card h-100 shadow-sm">
+    <img src="https://alisa.shop/cdn/shop/files/O1CN01lRRySn1KJXae0KsX5__2381171143-0-cib.jpg?v=1715225717" class="card-img-top" alt="Live Detection Tool">
+    <div class="card-body text-center">
+        <h5 class="card-title">Live Detection Tool</h5>
+        <p class="card-text">Downloadable desktop software for offline AI-based facial analysis & reporting..</p>
+        <div class="product-price">$99.99</div>
+        <button class="btn btn-outline-dark w-100 add-btn">Add to cart</button>
+    </div>
+</div>
+
+  <!-- Product 2 -->
+     <div class="card h-100 shadow-sm">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHscIGFaGOKWKBLR3RLIwcm3ZrV7k4dLkomw&s" class="card-img-top" alt="Face Serum">
+    <div class="card-body text-center">
+        <h5 class="card-title">Face Serum</h5>
+        <p class="card-text">Hydrating serum...</p>
+        <div class="product-price">$12.99</div>
+        <button class="btn btn-outline-dark w-100 add-btn">Add to cart</button>
+    </div>
+</div>
+
+
+        <!-- Product 3 -->
+       <div class="card h-100 shadow-sm">
+    <img src="https://tse3.mm.bing.net/th/id/OIP.na_FJYGKPMU4hUtg-woxiAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top"alt="Facial scrubs & Face Wash">
+    <div class="card-body text-center">
+        <h5 class="card-title">Facial scrubs & Face Wash</h5>
+        <p class="card-text">Removes oil, dirt, and acne-causing bacteria.</p>
+        <div class="product-price">$18.99</div>
+        <button class="btn btn-outline-dark w-100 add-btn">Add to cart</button>
+    </div>
+</div>
+
+        <!-- Product 4 -->
+        <div class="card h-100 shadow-sm">
+    <img src="https://awtlabelpack.com/wp-content/uploads/2023/02/BLOG-FDA-Checklist.jpg" class="card-img-top" alt="Natural Moisturizer">
+    <div class="card-body text-center">
+        <h5 class="card-title">Natural Moisturizer</h5>
+        <p class="card-text">Organic moisturizer for smooth glowing skin.</p>
+        <div class="product-price">$20.99</div>
+        <button class="btn btn-outline-dark w-100 add-btn">Add to cart</button>
+    </div>
+</div>
+
+        <!-- Product 5 -->
+        <div class="card h-100 shadow-sm">
+    <img src="https://images-na.ssl-images-amazon.com/images/I/51WZyrli8yL._AC_UL600_SR600,600_.jpg" class="card-img-top" alt="Clay Face Mask">
+    <div class="card-body text-center">
+        <h5 class="card-title">Clay Face Mask</h5>
+        <p class="card-text">Deep clean and tighten pores with natural clay.</p>
+        <div class="product-price">$23.99</div>
+        <button class="btn btn-outline-dark w-100 add-btn">Add to cart</button>
+    </div>
+</div>
+
+        <!-- Product 6 -->
+         <div class="card h-100 shadow-sm">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwpDWB5cZGm4RMkbtr454xF6LS_o8TPrqNOA&s" class="card-img-top" alt="Beard Oil">
+    <div class="card-body text-center">
+        <h5 class="card-title">Beard Oil</h5>
+        <p class="card-text">Strengthens follicles & promotes beard growth.</p>
+        <div class="product-price">$13.99</div>
+        <button class="btn btn-outline-dark w-100 add-btn">Add to cart</button>
+    </div>
+</div>
+
+        <!-- Product 7 -->
+       <div class="card h-100 shadow-sm">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwpDWB5cZGm4RMkbtr454xF6LS_o8TPrqNOA&s" class="card-img-top" alt="Grooming Kit">
+    <div class="card-body text-center">
+        <h5 class="card-title">Grooming Kit</h5>
+        <p class="card-text">Complete daily face care essentials in one kit.</p>
+        <div class="product-price">$70.99</div>
+        <button class="btn btn-outline-dark w-100 add-btn">Add to cart</button>
+    </div>
+</div>
+
+        <!-- Product 8 -->
+         <div class="card h-100 shadow-sm">
+    <img src="https://www.rollingstone.com/wp-content/uploads/2025/02/HIMS-new.png?w=1024" class="card-img-top" alt="Men's Skin Kit">
+    <div class="card-body text-center">
+        <h5 class="card-title">Men's Skin Kit</h5>
+        <p class="card-text">Designed for men's tough skin and daily needs.</p>
+        <div class="product-price">$25.99</div>
+        <button class="btn btn-outline-dark w-100 add-btn">Add to cart</button>
+    </div>
+</div>
+
+        <!-- Product 9 -->
+         <div class="card h-100 shadow-sm">
+    <img src="https://media.istockphoto.com/id/1546442230/photo/front-view-skin-care-products-on-wooden-decorative-piece.jpg?s=612x612&w=0&k=20&c=4qEsfqeNNAcrlzZOwMjs9mZzPBUf1ey22v0gSjt7NcY=" class="card-img-top" alt="Women's Skin Kit">
+    <div class="card-body text-center">
+        <h5 class="card-title">Women's Skin Kit</h5>
+        <p class="card-text">Designed for women's tough skin and daily needs.</p>
+        <div class="product-price">$25.99</div>
+        <button class="btn btn-outline-dark w-100 add-btn">Add to cart</button>
+    </div>
+</div>
+
+      </div>
+    </div>
+</section>
+
+  <!-- Footer with centered social icons -->
+  <footer style="background-color: #141e30; color: white; padding: 40px 0;">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-md-3 mb-4">
+          <h5 class="fw-bold">AI-FaceAnalyzer</h5>
+          <p>Your trusted AI for facial recognition and analysis.</p>
+        </div>
+
+        <div class="col-md-3 mb-4">
+          <h6 class="fw-bold">Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+            <li><a href="about.html" class="text-white text-decoration-none">About</a></li>
+            <li><a href="team.html" class="text-white text-decoration-none">Our Team</a></li>
+            <li><a href="contact.html" class="text-white text-decoration-none">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3 mb-4">
+          <h6 class="fw-bold">Services</h6>
+          <ul class="list-unstyled">
+            <li><a href="ai-face-analysis.html" class="text-white text-decoration-none">AI-Face Analysis</a></li>
+            <li><a href="ai-tools.html" class="text-white text-decoration-none">AI Tools</a></li>
+            <li><a href="products.html" class="text-white text-decoration-none">Products</a></li>
+            <li><a href="subscription.html" class="text-white text-decoration-none">Subscription</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3 mb-4">
+          <h6 class="fw-bold">More</h6>
+          <ul class="list-unstyled">
+            <li><a href="faq.html" class="text-white text-decoration-none">FAQ</a></li>
+            <li><a href="signup.html" class="text-white text-decoration-none">Signup</a></li>
+            <li><a href="login.html" class="text-white text-decoration-none">Login</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Centered Social Icons -->
+      <div class="d-flex justify-content-center mt-4">
+  <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook" style="width: 24px; margin: 0 10px;"></a>
+  <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Logo_of_Twitter.svg" alt="Twitter" style="width: 24px; margin: 0 10px;"></a>
+  <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" style="width: 24px; margin: 0 10px;"></a>
+</div>
+
+      <hr style="border-color: rgba(255,255,255,0.1); margin-top: 30px;">
+      <p class="text-center mb-0">&copy; 2025 FaceAnalyzer. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
